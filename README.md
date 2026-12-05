@@ -28,25 +28,25 @@ Sena e +Milionária, resumidas na [comparação entre as loterias](#comparação
 
 <!-- RESULTADOS:INICIO (gerado por mega_sena.report; não edite à mão) -->
 
-Histórico analisado: **3.085 concursos**, de 11/03/1996 a 12/11/2026 (último concurso: 3085).
+Histórico analisado: **3.094 concursos**, de 11/03/1996 a 03/12/2026 (último concurso: 3094).
 
 | Pergunta | Resultado | p-valor |
 |---|---|---|
-| As 60 dezenas saem com a mesma frequência? | **Não** | 0,005 (qui-quadrado corrigido); 0,007 (Monte Carlo) |
-| A proporção de pares segue a teoria? | Sim | 0,186 |
-| Os quadrantes recebem 25% cada? | Sim | 0,180 |
-| Apostar nas "quentes" vence o acaso? | Não | 0,604 |
-| Alguma das 4 estratégias vence o acaso (com Bonferroni)? | Não | menor p: 0,116 |
+| As 60 dezenas saem com a mesma frequência? | **Não** | 0,004 (qui-quadrado corrigido); 0,005 (Monte Carlo) |
+| A proporção de pares segue a teoria? | Sim | 0,208 |
+| Os quadrantes recebem 25% cada? | Sim | 0,198 |
+| Apostar nas "quentes" vence o acaso? | Não | 0,567 |
+| Alguma das 4 estratégias vence o acaso (com Bonferroni)? | Não | menor p: 0,118 |
 
 ![Frequência de cada dezena](reports/figures/megasena/frequencia_dezenas.png)
 
-**A frequência das dezenas não é perfeitamente uniforme.** O teste global rejeita H0 (p = 0,005), e o teste de Monte Carlo, que não depende de aproximações, confirma (p = 0,007). A dezena 10 saiu 362 vezes e a 26 saiu 250, contra 308 esperadas.
+**A frequência das dezenas não é perfeitamente uniforme.** O teste global rejeita H0 (p = 0,004), e o teste de Monte Carlo, que não depende de aproximações, confirma (p = 0,005). A dezena 10 saiu 365 vezes e a 26 saiu 250, contra 309 esperadas.
 
 | Período | Concursos | p-valor |
 |---|---|---|
 | 1996–2005 | 725 | 0,274 |
 | 2006–2015 | 1.050 | 0,185 |
-| 2016–2026 | 1.310 | < 0,001 |
+| 2016–2026 | 1.319 | < 0,001 |
 
 Essa quebra é **exploratória**: as janelas foram escolhidas depois de ver o teste global, então os p-valores por período não são confirmatórios. O desvio se concentra em 2016–2026 (p < 0,001). Isso sugere hipóteses, como mudança de equipamento ou viés físico das bolas, mas não as confirma: com os dados disponíveis, não dá para separar um viés real de um evento raro do acaso.
 
@@ -57,7 +57,7 @@ O desvio acumulado mostra como cada dezena se afasta do esperado ao longo do tem
 ![Pares e ímpares](reports/figures/megasena/pares_impares.png)
 ![Quadrantes](reports/figures/megasena/quadrantes.png)
 
-A composição de pares e ímpares segue a hipergeométrica prevista pela teoria (p = 0,186), e os quadrantes recebem 25% das dezenas cada (p = 0,180).
+A composição de pares e ímpares segue a hipergeométrica prevista pela teoria (p = 0,208), e os quadrantes recebem 25% das dezenas cada (p = 0,198).
 
 ### Distância entre as dezenas
 
@@ -71,12 +71,12 @@ Quão próximas saem as dezenas de um mesmo concurso? Números "colados", sequê
 
 | Teste | p-valor | p (Bonferroni) |
 |---|---|---|
-| Pares consecutivos por concurso | 0,207 | 1,000 |
-| Maior sequência de consecutivas por concurso | 0,997 | 1,000 |
-| Menor distância por concurso | 0,827 | 1,000 |
-| Saltos entre dezenas vizinhas (Monte Carlo) | 0,801 | 1,000 |
-| Distância entre todos os pares (Monte Carlo) | 0,345 | 1,000 |
-| Vizinha mais próxima de cada dezena (Monte Carlo) | 0,040 | 0,243 |
+| Pares consecutivos por concurso | 0,204 | 1,000 |
+| Maior sequência de consecutivas por concurso | 0,996 | 1,000 |
+| Menor distância por concurso | 0,808 | 1,000 |
+| Saltos entre dezenas vizinhas (Monte Carlo) | 0,780 | 1,000 |
+| Distância entre todos os pares (Monte Carlo) | 0,352 | 1,000 |
+| Vizinha mais próxima de cada dezena (Monte Carlo) | 0,043 | 0,261 |
 
 **Nenhuma medida de distância foge do acaso** depois da correção para múltiplas comparações. "Vizinha mais próxima de cada dezena (Monte Carlo)" tem p < 0,05 isoladamente, mas foram feitos 6 testes, e com Bonferroni o resultado deixa de ser significativo. No gráfico por dezena, 24, 27, 40 e 51 ficam fora da faixa de 95%; com 60 dezenas, espera-se que cerca de 3 fiquem fora por puro acaso.
 
@@ -91,12 +91,12 @@ Quão próximas saem as dezenas de um mesmo concurso? Números "colados", sequê
 | Estratégia | Acertos por concurso | p (Monte Carlo) | p (Bonferroni) |
 |---|---|---|---|
 | *esperado ao acaso* | *0,600* | | |
-| quentes (histórico) | 0,607 | 0,604 | 1,000 |
-| quentes (últimos 50) | 0,627 | 0,034 | 0,136 |
-| frias (histórico) | 0,572 | 0,029 | 0,116 |
-| aleatória | 0,592 | 0,533 | 1,000 |
+| quentes (histórico) | 0,608 | 0,567 | 1,000 |
+| quentes (últimos 50) | 0,626 | 0,038 | 0,152 |
+| frias (histórico) | 0,572 | 0,029 | 0,118 |
+| aleatória | 0,591 | 0,509 | 1,000 |
 
-**Nenhuma estratégia se distingue do acaso** depois da correção para múltiplas comparações. "quentes (últimos 50)" e "frias (histórico)" parecem promissoras isoladamente (p < 0,05), mas foram testadas 4 estratégias: alguma sempre pode parecer boa por sorte, e com Bonferroni a vantagem some. Nenhuma estratégia acertou sequer uma quina em 2.985 apostas.
+**Nenhuma estratégia se distingue do acaso** depois da correção para múltiplas comparações. "quentes (últimos 50)" e "frias (histórico)" parecem promissoras isoladamente (p < 0,05), mas foram testadas 4 estratégias: alguma sempre pode parecer boa por sorte, e com Bonferroni a vantagem some. Nenhuma estratégia acertou sequer uma quina em 2.994 apostas.
 
 A lição: um teste estatisticamente significativo não implica um efeito explorável. O tamanho do efeito importa tanto quanto o p-valor.
 
@@ -112,20 +112,20 @@ mesma em todas as colunas: o sorteio se comporta como aleatório?
 
 | Jogo | Regra | Concursos | Frequência | Pares/ímpares | Quadrantes | Distâncias¹ | Teste próprio² | Estratégias³ |
 |---|---|---|---|---|---|---|---|---|
-| Mega-Sena | 6 de 60 | 3.085 (desde 1996) | **0,005** | 0,186 | 0,180 | 0,243 | – | 0,116 |
-| Lotofácil | 15 de 25 | 3.829 (desde 2003) | **< 0,001** | 0,895 | 0,056 | 0,127 | – | 0,070 |
-| Quina | 5 de 80 | 7.167 (desde 1994) | **0,045** | 0,547 | 0,129 | 0,249 | – | 1,000 |
-| Lotomania | 20 de 100, aposta 50 | 2.999 (desde 1999) | 0,386 | 0,841 | **0,037** | 0,174 | – | 1,000 |
-| Timemania | 7 de 80, aposta 10 + Time do Coração | 2.467 (desde 2008) | 0,521 | 0,862 | 0,644 | 0,236 | 0,813 | 1,000 |
-| Dia de Sorte | 7 de 31 + Mês da Sorte | 1.347 (desde 2018) | 0,333 | 0,750 | 0,813 | 0,891 | 0,579 | 0,312 |
-| Dupla Sena | 6 de 50, 2 sorteios | 3.032 (desde 2001) | 0,284 | 0,567 | 0,755 | 1,000 | 0,391 | 0,192 |
-| +Milionária | 6 de 50 + 2 de 6 trevos | 407 (desde 2022) | 0,102 | 0,173 | 0,399 | 0,098 | 0,902 / 0,955 | 0,192 |
+| Mega-Sena | 6 de 60 | 3.094 (desde 1996) | **0,004** | 0,208 | 0,198 | 0,261 | – | 0,118 |
+| Lotofácil | 15 de 25 | 3.846 (desde 2003) | **< 0,001** | 0,885 | 0,059 | 0,094 | – | 0,052 |
+| Quina | 5 de 80 | 7.178 (desde 1994) | 0,051 | 0,527 | 0,131 | 0,297 | – | 1,000 |
+| Lotomania | 20 de 100, aposta 50 | 3.007 (desde 1999) | 0,400 | 0,861 | **0,042** | 0,141 | – | 1,000 |
+| Timemania | 7 de 80, aposta 10 + Time do Coração | 2.476 (desde 2008) | 0,513 | 0,850 | 0,611 | 0,261 | 0,813 | 1,000 |
+| Dia de Sorte | 7 de 31 + Mês da Sorte | 1.364 (desde 2018) | 0,350 | 0,719 | 0,738 | 0,795 | 0,494 | 0,422 |
+| Dupla Sena | 6 de 50, 2 sorteios | 3.040 (desde 2001) | 0,303 | 0,515 | 0,759 | 1,000 | 0,379 | 0,164 |
+| +Milionária | 6 de 50 + 2 de 6 trevos | 413 (desde 2022) | 0,097 | 0,169 | 0,518 | 0,105 | 0,909 / 0,966 | 0,194 |
 
 ¹ Menor p-valor entre os testes de distância do jogo, já corrigido por Bonferroni dentro do jogo. ² Mês da Sorte (Dia de Sorte), Time do Coração (Timemania, só até o concurso 1781, enquanto a lista de clubes foi fixa), trevos por trevo e por combinação (+Milionária) e dezenas em comum entre os dois sorteios (Dupla Sena). ³ Menor p-valor entre as estratégias do backtest, corrigido por Bonferroni. Em negrito, p < 0,05.
 
-Ao todo são **108 testes** nos 8 jogos (sem contar os recortes por período, que são exploratórios). Se todos os sorteios fossem perfeitamente aleatórios, cerca de 5 dariam p < 0,05 só por acaso; deram **16**. Parte do excesso é o mesmo achado contado mais de uma vez: 3 deles são estratégias do backtest de jogos cuja frequência já deu significativa, e essas estratégias escolhem as dezenas justamente pela frequência. Olhados juntos, os 108 p-valores são compatíveis com a distribuição uniforme esperada sob H0 (Kolmogorov-Smirnov, p = 0,126; aproximado, porque testes do mesmo jogo usam os mesmos sorteios).
+Ao todo são **108 testes** nos 8 jogos (sem contar os recortes por período, que são exploratórios). Se todos os sorteios fossem perfeitamente aleatórios, cerca de 5 dariam p < 0,05 só por acaso; deram **15**. Parte do excesso é o mesmo achado contado mais de uma vez: 3 deles são estratégias do backtest de jogos cuja frequência já deu significativa, e essas estratégias escolhem as dezenas justamente pela frequência. Olhados juntos, os 108 p-valores são compatíveis com a distribuição uniforme esperada sob H0 (Kolmogorov-Smirnov, p = 0,123; aproximado, porque testes do mesmo jogo usam os mesmos sorteios).
 
-Com a correção de Bonferroni para os 108 testes (p < 0,0005), sobrevive só o teste de frequência das 25 dezenas da Lotofácil (p < 0,001). Mesmo assim, nenhuma estratégia de aposta da Lotofácil vence o acaso no backtest (menor p com Bonferroni: 0,070): o desvio é estatisticamente detectável, mas pequeno demais para ser explorado. Já o desvio de frequência da Mega-Sena (p = 0,005), destaque da seção anterior, não passa nessa régua: olhando 8 loterias, um p desse tamanho em algum lugar é esperado.
+Com a correção de Bonferroni para os 108 testes (p < 0,0005), sobrevive só o teste de frequência das 25 dezenas da Lotofácil (p < 0,001). Mesmo assim, nenhuma estratégia de aposta da Lotofácil vence o acaso no backtest (menor p com Bonferroni: 0,052): o desvio é estatisticamente detectável, mas pequeno demais para ser explorado. Já o desvio de frequência da Mega-Sena (p = 0,004), destaque da seção anterior, não passa nessa régua: olhando 8 loterias, um p desse tamanho em algum lugar é esperado.
 
 As figuras e tabelas de cada jogo ficam em `reports/figures/<jogo>` e `reports/<jogo>`.
 

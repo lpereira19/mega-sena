@@ -1,7 +1,7 @@
 teste,estatistica,graus_liberdade,p_valor,observacao,p_valor_bonferroni
-Pares consecutivos por concurso,5.980096617983194,9,0.7419086476759968,10 categorias,1.0
-Maior sequência de consecutivas por concurso,4.183920768301947,5,0.5232513057969114,6 categorias,1.0
-Menor distância por concurso,0.6992525357433055,1,0.40303496708950104,2 categorias,1.0
-Saltos entre dezenas vizinhas (Monte Carlo),30.955924377321317,19,0.028985507246376812,2000 simulações,0.17391304347826086
-Distância entre todos os pares (Monte Carlo),84.63254101974795,98,0.18040979510244878,2000 simulações,1.0
-Vizinha mais próxima de cada dezena (Monte Carlo),97.70449915351678,100,0.5582208895552224,2000 simulações,1.0
+Pares consecutivos por concurso,5.75210589415213,9,0.7644493168251768,10 categorias,1.0
+Maior sequência de consecutivas por concurso,3.9320853782241314,5,0.5592349279567446,6 categorias,1.0
+Menor distância por concurso,0.42653586332467386,1,0.5136936613575,2 categorias,1.0
+Saltos entre dezenas vizinhas (Monte Carlo),31.69234083183807,19,0.02348825587206397,2000 simulações,0.14092953523238383
+Distância entre todos os pares (Monte Carlo),83.19924553566568,98,0.2128935532233883,2000 simulações,1.0
+Vizinha mais próxima de cada dezena (Monte Carlo),97.89179502768147,100,0.5627186406796602,2000 simulações,1.0

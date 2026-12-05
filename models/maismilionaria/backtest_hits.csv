@@ -306,6 +306,12 @@ concurso,estrategia,acertos
 405,quentes (histórico),3
 406,quentes (histórico),0
 407,quentes (histórico),1
+408,quentes (histórico),0
+409,quentes (histórico),1
+410,quentes (histórico),0
+411,quentes (histórico),0
+412,quentes (histórico),2
+413,quentes (histórico),1
 101,quentes (últimos 50),2
 102,quentes (últimos 50),1
 103,quentes (últimos 50),1
@@ -613,6 +619,12 @@ concurso,estrategia,acertos
 405,quentes (últimos 50),0
 406,quentes (últimos 50),2
 407,quentes (últimos 50),1
+408,quentes (últimos 50),0
+409,quentes (últimos 50),1
+410,quentes (últimos 50),0
+411,quentes (últimos 50),1
+412,quentes (últimos 50),0
+413,quentes (últimos 50),1
 101,frias (histórico),1
 102,frias (histórico),1
 103,frias (histórico),1
@@ -920,6 +932,12 @@ concurso,estrategia,acertos
 405,frias (histórico),1
 406,frias (histórico),0
 407,frias (histórico),0
+408,frias (histórico),0
+409,frias (histórico),1
+410,frias (histórico),2
+411,frias (histórico),0
+412,frias (histórico),1
+413,frias (histórico),0
 101,aleatória,2
 102,aleatória,0
 103,aleatória,0
@@ -1227,3 +1245,9 @@ concurso,estrategia,acertos
 405,aleatória,0
 406,aleatória,3
 407,aleatória,1
+408,aleatória,0
+409,aleatória,0
+410,aleatória,0
+411,aleatória,0
+412,aleatória,2
+413,aleatória,0

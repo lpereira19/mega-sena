@@ -1,8 +1,8 @@
 teste,estatistica,graus_liberdade,p_valor,observacao
-Frequência das 60 dezenas,90.61258178762232,59,0.005104047818492218,corrigido 54/59
-Frequência das 60 dezenas (Monte Carlo),82.93354943273907,59,0.0069965017491254375,estatística sem correção; 2000 simulações
-Pares por concurso vs. hipergeométrica,8.792802166146874,6,0.1855704177501067,7 categorias
-Total de dezenas por quadrante,4.888628769233847,3,0.18013631789109197,corrigido 54/59
+Frequência das 60 dezenas,92.14079819962174,59,0.0037448112238632467,corrigido 54/59
+Frequência das 60 dezenas (Monte Carlo),84.33225597931481,59,0.005497251374312844,estatística sem correção; 2000 simulações
+Pares por concurso vs. hipergeométrica,8.429459883585418,6,0.2082972948444671,7 categorias
+Total de dezenas por quadrante,4.668414374296727,3,0.19775111730073663,corrigido 54/59
 "Frequência das 60 dezenas, 1996-2005",65.05823754789272,59,0.2740537292262776,pós-hoc; 725 concursos
 "Frequência das 60 dezenas, 2006-2015",68.5731922398589,59,0.18451019329427798,pós-hoc; 1050 concursos
-"Frequência das 60 dezenas, 2016-2026",105.3392705682782,59,0.00019825518034486528,pós-hoc; 1310 concursos
+"Frequência das 60 dezenas, 2016-2026",109.10518630837053,59,7.928007838256417e-05,pós-hoc; 1319 concursos
